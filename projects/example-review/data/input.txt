@@ -1,0 +1,12 @@
+Document title: Q4 Product Update
+Author: J. Doe
+Date: 2026-01-30
+
+Highlights:
+- Revenue up 12% QoQ
+- Churn reduced by 2.1%
+- New onboarding flow launched
+
+Risks:
+- Support backlog increased 18%
+- Two critical bugs in analytics
